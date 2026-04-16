@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# dbt
+data/target/
+data/logs/
+data/dbt_packages/
+data/.user.yml
+*.duckdb
+*.duckdb.wal
+
+# Node
+node_modules/
+frontend/dist/
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

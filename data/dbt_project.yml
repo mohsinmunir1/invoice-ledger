@@ -1,0 +1,24 @@
+name: invoice_ledger
+version: '1.0.0'
+profile: invoice_ledger
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+seeds:
+  invoice_ledger:
+    raw_invoices:
+      +column_types:
+        paid_date: varchar
+
+models:
+  invoice_ledger:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: ephemeral
+    marts:
+      +materialized: table

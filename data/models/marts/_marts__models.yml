@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: fct_invoices
+    description: "Denormalized invoice fact table — single source for the API"
+    columns:
+      - name: invoice_id
+        tests:
+          - unique
+          - not_null
+      - name: payment_status
+        tests:
+          - accepted_values:
+              values: ['paid', 'paid_late', 'pending', 'overdue']
+      - name: aging_bucket
+        tests:
+          - accepted_values:
+              values: ['N/A', 'current', '1-30 days', '31-60 days', '61-90 days', '90+ days']

@@ -1,0 +1,26 @@
+invoice_id,invoice_number,customer_name,customer_email,issued_date,due_date,paid_date,currency,notes,created_at
+ba3705bc-9f1f-5aa2-bcf7-2fb58f7299a3,INV-2024-0001,Globex Industries,ap@globex.com,2024-01-17,2024-03-02,2024-01-20,USD,,2024-01-17T09:43:00
+494a5965-f129-5657-af5a-101d1652bc0e,INV-2024-0002,Soylent Corp,invoices@soylent.co,2024-02-18,2024-04-18,2024-02-19,USD,,2024-02-18T11:14:00
+83e03064-3b48-5b5f-8f8d-1da09f31ea4e,INV-2024-0003,Cyberdyne Systems,finance@cyberdyne.ai,2024-01-18,2024-02-17,,USD,Net 15 terms,2024-01-18T16:26:00
+94b6ee7e-b415-5d40-a120-33a28fb1b4da,INV-2024-0004,Pied Piper,ap@piedpiper.net,2024-05-26,2024-06-10,,USD,Payment plan agreed,2024-05-26T10:44:00
+9b45cdbe-75ac-56c7-828f-5a214aa6b98c,INV-2024-0005,Wayne Enterprises,accounts@wayne.biz,2024-05-26,2024-06-25,2024-06-11,USD,Payment plan agreed,2024-05-26T09:05:00
+8e0a56a3-d569-5090-9cb1-4b0268d168b5,INV-2024-0006,Globex Industries,ap@globex.com,2024-07-06,2024-08-20,,USD,Payment plan agreed,2024-07-06T08:46:00
+f4097a64-323e-561a-8fa9-b1893cf717ca,INV-2024-0007,Soylent Corp,invoices@soylent.co,2024-03-08,2024-05-07,2024-03-21,USD,Due on receipt,2024-03-08T17:56:00
+dbc399bd-3894-52e8-98cb-d1af8c32a686,INV-2024-0008,Cyberdyne Systems,finance@cyberdyne.ai,2024-04-12,2024-04-27,2024-04-21,USD,Net 15 terms,2024-04-12T12:05:00
+5f2f7a3a-35dc-5e10-ad42-7745aad6e4e5,INV-2024-0009,Globex Industries,ap@globex.com,2024-07-17,2024-08-31,2024-08-04,USD,Due on receipt,2024-07-17T10:23:00
+411e1511-5cd3-559e-b01d-681f275ef368,INV-2024-0010,Umbrella LLC,finance@umbrella.co,2024-05-20,2024-06-04,,USD,,2024-05-20T10:34:00
+c9b52dae-c3f8-55c6-904c-f02954635446,INV-2024-0011,Umbrella LLC,finance@umbrella.co,2024-03-28,2024-05-27,2024-05-02,USD,,2024-03-28T16:14:00
+01359979-e977-53aa-acc4-8ed423eafb43,INV-2024-0012,Wayne Enterprises,accounts@wayne.biz,2024-02-02,2024-03-03,,USD,Due on receipt,2024-02-02T13:25:00
+f3f88980-7917-568c-af75-667fe690fd98,INV-2024-0013,Globex Industries,ap@globex.com,2024-04-22,2024-06-06,2024-05-18,USD,,2024-04-22T14:56:00
+e6836eb9-cafa-55fa-9717-4e44968155b7,INV-2024-0014,Pied Piper,ap@piedpiper.net,2024-03-18,2024-05-02,2024-04-17,USD,,2024-03-18T16:16:00
+d8da30e6-41c1-51bb-85fa-307f03bfc14b,INV-2024-0015,Cyberdyne Systems,finance@cyberdyne.ai,2024-08-11,2024-10-10,2024-08-14,USD,Net 30 terms,2024-08-11T16:31:00
+07e6ea0c-2c3f-5c48-b2b2-4c17da54f862,INV-2024-0016,Acme Corp,billing@acme.com,2024-03-01,2024-03-31,,USD,Net 30 terms,2024-03-01T14:38:00
+36b1aace-7bec-5f72-a507-14bb040d73ad,INV-2024-0017,Hooli Inc,billing@hooli.tech,2024-07-18,2024-09-16,2024-08-17,USD,,2024-07-18T08:43:00
+26a80d30-7204-504a-92ce-586845b7b9aa,INV-2024-0018,Globex Industries,ap@globex.com,2024-10-05,2024-11-19,,USD,Due on receipt,2024-10-05T13:07:00
+eb222416-0498-54e9-973f-03965ee3dc42,INV-2024-0019,Hooli Inc,billing@hooli.tech,2024-03-25,2024-05-24,2024-04-05,USD,Net 15 terms,2024-03-25T16:48:00
+43bc3c1f-a12a-53a0-bcb6-c3a78e36797a,INV-2024-0020,Soylent Corp,invoices@soylent.co,2024-02-28,2024-04-13,,USD,Net 15 terms,2024-02-28T16:38:00
+953ae185-7f0a-54d0-82bb-229300ead003,INV-2024-0021,Initech,invoices@initech.com,2024-07-14,2024-08-13,2024-08-11,USD,Due on receipt,2024-07-14T08:38:00
+23aea997-1d8d-5684-9900-245a5403189f,INV-2024-0022,Pied Piper,ap@piedpiper.net,2024-01-14,2024-01-29,,USD,Net 30 terms,2024-01-14T12:15:00
+1059224b-e48d-595f-bdd6-d1487734aa91,INV-2024-0023,Umbrella LLC,finance@umbrella.co,2024-10-21,2024-11-05,2024-11-16,USD,,2024-10-21T09:48:00
+0a8da5b9-e1d9-511d-8e51-d8069c06ae81,INV-2024-0024,Initech,invoices@initech.com,2024-03-10,2024-05-09,,USD,,2024-03-10T10:16:00
+40d896bc-8b92-5dba-bf8a-be675d782746,INV-2024-0025,Cyberdyne Systems,finance@cyberdyne.ai,2024-08-08,2024-09-07,,USD,Due on receipt,2024-08-08T11:45:00

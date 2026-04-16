@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: int_invoice_totals
+    description: "Aggregated line item totals per invoice"
+
+  - name: int_invoice_status
+    description: "Derived payment status from invoice dates"
+
+  - name: int_invoice_aging
+    description: "Aging buckets for unpaid invoices"
